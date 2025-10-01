@@ -14,7 +14,7 @@ namespace T1
             string t1, t2;
             Console.WriteLine("¿Desea saber los productos que hay en venta?");
             t1 = Console.ReadLine();
-            if (t1 == "Si")
+            if (t1 == "No")
             {
                 Console.WriteLine("GRACIAS POR SU INTERES EN NUESTRA TIENDA :)");
                 Console.WriteLine("¿Que tipo de cliente eres?:");
